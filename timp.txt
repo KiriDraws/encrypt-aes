@@ -1,0 +1,3 @@
+Encryption time: PT0.001219757S
+Decryption time: PT0.000380804S
+
